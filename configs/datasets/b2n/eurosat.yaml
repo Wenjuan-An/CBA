@@ -1,0 +1,3 @@
+DATASET:
+  NAME: "EuroSAT"
+  GPT_DIR: "./gpt_data"
